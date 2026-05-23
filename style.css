@@ -1,0 +1,263 @@
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+    body{
+        color: white;
+        background-color: #111;
+    }
+    header{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 20px 60px;
+        background-color: black;
+        position:relative;
+        top: 0;
+        z-index: 100;
+    }
+
+    .logo{
+         position: relative;
+         left: 0;
+        font-size: 30px;
+        font-weight: bold;
+        color:#ff3c00;
+    }
+    nav a{
+        text-decoration: none;
+        color: white;
+        margin-left: 25px;
+        transition: 0.3s;
+    }
+    nav a:hover{
+       color:#ff3c00
+    }
+.hero{
+    height: 90vh;
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1200&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+.hero h1{
+    font-size: 60px;
+    margin-bottom:20px;
+    animation: shubham 1.2s ease;
+}
+.hero p{
+    margin-bottom: 30px;
+    font-size: 22px;
+    color: white;
+}
+.btn{
+    background-color: #ff3c00;
+    width: 100px;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 8px;
+    transition: 0.3s;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+.btn:hover{
+    background-color: white;
+    color: #111;
+    transform: scale(1.05);
+}
+ section{
+      padding:70px 50px;
+    }
+.title{
+    text-align: center;
+       font-size:25px;
+      margin-bottom:50px;
+      color:#ff3c00;
+}
+.title h2{
+    margin-top:100px ;
+}
+.plans{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;}
+.card{
+         background:#1c1c1e;
+      padding:30px;
+      border-radius:15px;
+      text-align:center;
+      transition:0.4s;
+      box-shadow:0 5px 15px rgba(0,0,0,0.4);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+    .card h3{
+        font-size: 28px;
+        margin-bottom: 21px;
+        color: #ff3c00;
+
+    }
+    .price{
+        font-size: 31px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+    .card p{
+        margin: 10px 0;
+        color: white;
+    }
+.trainer{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+.trainer-card{
+    background-color: #1c1c1e;
+    width: 280px;
+overflow: hidden;
+border-radius: 15px;
+text-align: center;
+transform: 0.4s;
+}
+
+.trainer-card p{
+    color: white;
+    font-size:20px;
+}
+ .trainer-card:hover{
+      transform:scale(1.05);
+    }
+    .trainer-card img
+    {
+        width: 100%;
+        height: 300px;
+        /* background-size: cover; */
+          object-fit:cover;
+    }
+    
+    .trainer-card h3{
+      margin-top:15px;
+      color:#ff3c00;
+    }
+      .trainer-card p{
+      padding-bottom:20px;
+    }
+    .highlight{
+        background-color: #1c1c1c;
+        line-height: 1.5;
+        padding: 25px;
+        border-radius: 10px;
+
+    }
+
+    .highlight h2{
+  text-align: center;
+  color: #ff3c00;
+
+    }
+
+     .highlight p{
+        text-align: center;
+        font-family:  Arial, sans-serif;
+     }
+ .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:15px;
+      transition:0.4s;
+    }
+
+    .gallery img:hover{
+      transform:scale(1.05);
+    }
+
+    .contact{
+      text-align:center;
+      background:#1c1c1c;
+      border-radius:20px;
+      margin:40px;
+      padding:50px 20px;
+    }
+
+    .contact input,
+    .contact textarea{
+      width:80%;
+      padding:14px;
+      margin:10px 0;
+      border:none;
+      border-radius:8px;
+    }
+
+    .contact button{
+      padding:14px 30px;
+      background:#ff3c00;
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .contact button:hover{
+      background:white;
+      color:black;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:black;
+    }
+
+    @keyframes shubham{
+      from{
+        opacity:0;
+        transform:translateY(-50px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @media(max-width:768px){
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:15px;
+      }
+
+      .hero h1{
+        font-size:40px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+
+      section{
+        padding:50px 20px;
+      }
+    }
